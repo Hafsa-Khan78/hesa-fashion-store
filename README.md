@@ -1,16 +1,105 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# HESA – Modest Fashion Store
 
-Currently, two official plugins are available:
+A modern and elegant e-commerce website focused on modest fashion, featuring abayas and stylish collections.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the Project
 
-## React Compiler
+HESA is a React-based fashion store website designed to provide a clean, elegant, and user-friendly shopping experience. The website showcases modest fashion products through a minimal and modern interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Elegant and responsive user interface
+- Modern homepage design
+- Product browsing
+- Shop page
+- Shopping cart
+- About page
+- Contact page
+- Reusable React components
+- Smooth navigation between pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+
+## Project Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Hafsa-Khan78/hesa-fashion-store.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd hesa-fashion-store
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the website.
+
+## Build for Production
+
+To create a production build, run:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+hesa-fashion-store/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── Aboutpage.jsx
+│   ├── Cartpage.jsx
+│   ├── Contactpage.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── shop.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Author
+
+**Hafsa Khan**
+
+Frontend Developer
+
+## Repository
+
+[HESA Fashion Store – GitHub](https://github.com/Hafsa-Khan78/hesa-fashion-store)
+
+---
+
+*Built with React and Vite.*
